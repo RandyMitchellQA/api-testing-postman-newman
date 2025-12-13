@@ -4,8 +4,9 @@
   "description": "HEAD # api-testing-postman-newman API testing project using Postman collections and Newman with CI",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "test": "newman run collections/jsonplaceholder.collection.json",
+  "test:report": "newman run collections/jsonplaceholder.collection.json -r htmlextra --reporter-htmlextra-export reports/newman-report.html"
+},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/RandyMitchellQA/api-testing-postman-newman.git"
